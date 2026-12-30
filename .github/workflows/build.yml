@@ -8,7 +8,7 @@ permissions:
   packages: write
 
 env:
-  R_NACOS_VERSION: v0.8.9
+  R_NACOS_VERSION: v0.8.10
 
 jobs:
   build:
